@@ -1,0 +1,12 @@
+{
+  "name": "bson-converter",
+  "version": "1.0.0",
+  "description": "A simple BSON converter util",
+  "main": "index.js",
+  "dependencies": {
+    "bson": "^7.0.0"
+  },
+  "scripts": {
+    "start":"node index.js"
+  }
+}
